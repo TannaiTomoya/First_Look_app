@@ -1,5 +1,6 @@
 MediaPipe Face Mesh — @mediapipe/face_mesh
 MediaPipe Pose — @mediapipe/pose
+MediaPipe Image Segmenter — @mediapipe/tasks-vision and Selfie Multiclass
 https://github.com/google-ai-edge/mediapipe
 
 

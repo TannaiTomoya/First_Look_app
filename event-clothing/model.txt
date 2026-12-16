@@ -1,0 +1,10 @@
+MediaPipe Selfie Multiclass Image Segmenter (256 x 256, float32, v1)
+MediaPipe / Google
+https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite
+
+Unmodified binary, 16,371,837 bytes
+SHA-256 c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0
+Mirror https://github.com/cvtsh248/passporttool/blob/main/models/selfie_multiclass_256x256.tflite
+Verified against the Git LFS object ID published by torinmb/mediapipe-touchdesigner and 8thwall/8thwall.
+MediaPipe license ../mediapipe-license.txt
