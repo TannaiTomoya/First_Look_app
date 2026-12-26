@@ -1,5 +1,5 @@
 :HL["/First_Look_app/_next/static/css/a35a73c3b29c27fd.css","style"]
 :HL["/First_Look_app/_next/static/css/637ccd23cd276022.css","style"]
 :HL["/First_Look_app/_next/static/css/c7175376fccdb2b2.css","style"]
-:HL["/First_Look_app/_next/static/css/dc82c411878850d5.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"DsUmQSneb888nllhIpxG8"}
+:HL["/First_Look_app/_next/static/css/20a9226d53841d43.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"_not-found","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"rGr1cz8TFnJBQPelPe8MQ"}
